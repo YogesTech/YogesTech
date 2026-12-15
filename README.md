@@ -1,7 +1,7 @@
 <!-- Profile Header -->
 <h1 align="center">Hi, I'm Yogeshwaran B 👋</h1>
 <p align="center">
-  <b>Full Stack Developer · Java • Spring Boot • MySQL • React/Thymeleaf</b><br/>
+  <b>Full Stack Developer · Java • Spring Boot • MySQL • Angular/React</b><br/>
   MCA (IGNOU) · Chennai, India · Open to Front-End, Back-End, and Full Stack Developer roles
 </p>
 
@@ -19,7 +19,7 @@
 ---
 
 ### 👨‍💻 About Me
-- Full Stack Developer familiar with **Java, Spring Boot, MySQL, Thymeleaf, React, Tailwind CSS**  
+- Full Stack Developer familiar with **Java, Spring Boot, MySQL, Angular, Thymeleaf, React, Tailwind CSS**  
 - Experienced in building web applications with authentication, role-based access, and REST APIs  
 - Knowledge of **OOP, database design, and version control with Git/GitHub**  
 - Interested in modern web technologies, clean architecture, and user-friendly UI/UX
